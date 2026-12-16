@@ -15,7 +15,7 @@ Mis skills de [Claude Code](https://claude.com/claude-code), una carpeta por ski
 Claude Code carga las skills desde `~/.claude/skills/<nombre>/SKILL.md`. Con enlaces simbólicos, un `git pull` aquí las actualiza todas:
 
 ```sh
-gh repo clone Phiripp/phiripp-skills ~/Desktop/phiripp-skills
+git clone https://github.com/Phiripp/phiripp-skills.git ~/Desktop/phiripp-skills
 ~/Desktop/phiripp-skills/install.sh
 ```
 
